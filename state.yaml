@@ -76,3 +76,16 @@ events:
     status: official
     note: השבעת 120 חברי הכנסת ובחירת יו"ר הכנסת. שעת הסיום משוערת.
     source: https://www.jns.org/news/israel-news/israels-26th-knesset-set-to-be-inaugurated-nov-10
+  - id: auto-mandate-returned-20261130
+    type: mandate_returned
+    date: 2026-11-30
+    candidate: גדי איזנקוט
+    status: official
+    origin: auto
+    source: https://www.israelhayom.co.il/news/world-news/europe/article/21968215
+    sources:
+      - publisher: ישראל היום
+        title: השמאל ניצח בבחירות בשבדיה, לא הצליח להרכיב ממשלה - והימין נותר בשלטון
+        url: https://www.israelhayom.co.il/news/world-news/europe/article/21968215
+        published: 2026-11-30T22:25
+    note: הוצע אוטומטית; ממתין לאישור.
