@@ -76,3 +76,16 @@ events:
     status: official
     note: השבעת 120 חברי הכנסת ובחירת יו"ר הכנסת. שעת הסיום משוערת.
     source: https://www.jns.org/news/israel-news/israels-26th-knesset-set-to-be-inaugurated-nov-10
+  - id: auto-success-notice-20261206
+    type: success_notice
+    date: 2026-12-06
+    candidate: גדי איזנקוט
+    status: official
+    origin: auto
+    source: https://www.haaretz.co.il/news/elections/2026-12-06/ty-article/.premium/000001a2-4a14-deb1-adee-fe5fefd60000
+    sources:
+      - publisher: הארץ
+        title: איזנקוט יכריז היום כי הצליח להרכיב ממשלה, גם אם יהדות התורה תחליט שלא להצטרף אליה
+        url: https://www.haaretz.co.il/news/elections/2026-12-06/ty-article/.premium/000001a2-4a14-deb1-adee-fe5fefd60000
+        published: 2026-12-06T08:57
+    note: הוצע אוטומטית; ממתין לאישור.
