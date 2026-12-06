@@ -76,3 +76,44 @@ events:
     status: official
     note: השבעת 120 חברי הכנסת ובחירת יו"ר הכנסת. שעת הסיום משוערת.
     source: https://www.jns.org/news/israel-news/israels-26th-knesset-set-to-be-inaugurated-nov-10
+  - id: auto-success-notice-20261206
+    type: success_notice
+    date: 2026-12-06
+    candidate: גדי איזנקוט
+    status: official
+    origin: auto
+    source: https://news.google.com/rss/articles/CBMie0FVX3lxTFBLUFRFY0N2SEVtTDRSTXVCZHluYTdtWWtuV09TbzlNY2NfZmdjVGpId1RBVnNPT2tIR3JBckpkdkVMRlgyMjdfT2c4WGZ4MzBnclZ1U25YdFNzWkZvQlJ4Y1dLYWh2ckNaZjk5eEF3aTZGMDY5R19jcEZYZw?oc=5
+    sources:
+      - publisher: כיכר השבת
+        title: "יו\"ר 'ביחד!' גדי איזנקוט הודיע לנשיא: עלה בידי להרכיב ממשלה"
+        url: https://news.google.com/rss/articles/CBMie0FVX3lxTFBLUFRFY0N2SEVtTDRSTXVCZHluYTdtWWtuV09TbzlNY2NfZmdjVGpId1RBVnNPT2tIR3JBckpkdkVMRlgyMjdfT2c4WGZ4MzBnclZ1U25YdFNzWkZvQlJ4Y1dLYWh2ckNaZjk5eEF3aTZGMDY5R19jcEZYZw?oc=5
+        published: 2026-12-06T21:30
+      - publisher: The Times of Israel
+        title: Eisenkot tells Herzog he has formed a government, paving way for Netanyahu’s ouster
+        url: https://news.google.com/rss/articles/CBMixgFBVV95cUxNMlV2Ry05OUZUVUk4ZWFhbnBXVkZubFpuWVFHNWMwMkh0NUk1R0k1Q0VrRExscjZ4WnJZVUVoYkRRV3VIajh2QjU3THg4UWp1VXp4UDRUMjdtVnZKblo2Z3dSU3lhcU1JSzJYR3lNTzNsREpadlJ2OEJDbktzaFQ1NGtkekVSY1BqT1AzYURUNl9sdjhzMHJQeW44LW9uanBpekxVZ3VfS01kNHlrSWNoTjBUNXlBNmJkZXY3Q2g5QUN5a2RfM0E?oc=5
+        published: 2026-12-06T21:28
+      - publisher: C14
+        title: '"אללה בידו": איזנקוט הודיע לנשיא כי הצליח להרכיב ממשלה'
+        url: https://news.google.com/rss/articles/CBMiTkFVX3lxTE10UWozd3BscHFEOXU5X2xIYWpaTm9Sa1I3VlItZmJ5YWdzQXN1SzZvTmZUb1dZeUY5ZUFaX3R1ckpjaXZ3V2pBZUtTNnNLUQ?oc=5
+        published: 2026-12-06T21:13
+      - publisher: Haaretz
+        title: Eisenkot tells President Herzog he succeeded in forming a government
+        url: https://news.google.com/rss/articles/CBMilwJBVV95cUxQQ1FzVE00R1ZGbDd6bWZwM3pORUFFaUNOdFZjMlJCb0NzV3VEZDUzdnZCT3lqdWtJWHlZMkxXSFZLQm5NNEVkV05XX2VfSjF2bWZFdWNPUW5ubWFzVXJSSW9vVzZlUFdxY0w5UjZrdUV1d05RWll1WVVfLWwteVltQzJ5UlFLVE5VWlNpdHZkM3FucHJMbEc3SVgxNHVzWFpwZFI1ZWx0RS10SDUzVnpNZlh2YnBra1dTeTFMaFp1anlQeFFQT0IxZ3c3TUlRTFdTUmlDdENaOW9TZm5SZnNLMVhPbVF0SEx1MEFuSjEzMUZ0YmxBZHE0c1A4T0ppWk1FbjVlWEM4MlptTW81VmM5NWxZQ1M0Ync?oc=5
+        published: 2026-12-06T21:13
+      - publisher: ynet
+        title: '"עלה בידי": גדי איזנקוט הודיע לנשיא יצחק הרצוג שהצליח להרכיב ממשלה'
+        url: https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmc00tamFXVzdoVWZCY0o3TFJEMUg2cjRjSnc1bTdwZm5IRnVKOWNVeEQtNnMyU2JuU3J2YlF0N0VuU2hsM1dheE9LeG8yd0JsZ2VMbkJfSXNYdw?oc=5
+        published: 2026-12-06T21:12
+      - publisher: ynet
+        title: 'עלה בידו: איזנקוט הודיע לנשיא שהצליח להרכיב ממשלה'
+        url: https://www.ynet.co.il/news/article/hkoz26iyqe
+        published: 2026-12-06T21:12
+      - publisher: הארץ
+        title: איזנקוט הודיע לנשיא כי הצליח להרכיב ממשלה
+        url: https://news.google.com/rss/articles/CBMiqAFBVV95cUxONG9yLUppdEpBNkhhRWV5YUJvdWl6ZTUyS2gxNFhidHNjS0t2TTU2MkxrVVJkb01aT0NfeXBicWlybkVsMDkwU2s4Ykp5ZlVBeEJ2eHkzcWVSbVBHRjV3V21aR1RJUV9IZGZTa3NFY0o4NldYWTNwRV9VYUFrLVlaV0dxMU5nT3B0Wi1EOEo5S0tVVkN0SVBSSDVGeGtubFcwc0hnYzNxUVk?oc=5
+        published: 2026-12-06T21:12
+      - publisher: מעריב
+        title: גדי איזנקוט הודיע לנשיא המדינה כי עלה בידו להרכיב את הממשלה
+        url: https://www.maariv.co.il/news/politics/article-1395887
+        published: 2026-12-06T17:05
+    note: 'נוסף אוטומטית: דווח ב־6 מקורות בלתי תלויים.'

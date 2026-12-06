@@ -1,1 +1,13 @@
-{"applied": {}}
+{
+  "applied": {
+    "ad85549bb5": {
+      "applied_at": "2026-12-06T23:22+02:00",
+      "candidate": "גדי איזנקוט",
+      "date": "2026-12-06",
+      "days": null,
+      "event_id": "auto-success-notice-20261206",
+      "result": null,
+      "type": "success_notice"
+    }
+  }
+}
